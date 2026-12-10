@@ -52,7 +52,7 @@ export const SPOTS = [
     name: '築地場外市場',
     type: 'food',
     art: 'food',
-    watercolorUrl: '/images/spots/1.jpg',
+    watercolorUrl: 'images/spots/1.jpg',
     area: '中央區・築地',
     description: '清晨聚集新鮮海產、現煎玉子燒與海鮮丼飯的小巷市場，適合早起散步吃一頓熱騰騰的早餐。',
     note: '建議 08:30 前抵達，避開人潮也比較好買到剛出爐的玉子燒。'
@@ -63,7 +63,7 @@ export const SPOTS = [
     name: '神保町古書街喫茶',
     type: 'food',
     art: 'food',
-    watercolorUrl: '/images/spots/2.jpg',
+    watercolorUrl: 'images/spots/2.jpg',
     area: '千代田區・神保町',
     description: '隱身在舊書店林立街區的昭和老喫茶店，提供深焙手沖咖啡、厚片吐司與經典歐風咖哩。',
     note: '點一杯維也納咖啡配布丁，很適合翻剛買到的舊書。'
@@ -74,7 +74,7 @@ export const SPOTS = [
     name: '明治神宮',
     type: 'sight',
     art: 'sight',
-    watercolorUrl: '/images/spots/3.jpg',
+    watercolorUrl: 'images/spots/3.jpg',
     area: '澀谷區・代代木',
     description: '被大片常綠森林包圍的神社，跨過巨大的木造鳥居後，城市喧囂瞬間被樹影隔絕。',
     note: '清晨陽光穿過參道樹梢時最安靜，地板碎石聲很有療癒感。'
@@ -85,7 +85,7 @@ export const SPOTS = [
     name: '谷根千下町散步道',
     type: 'sight',
     art: 'sight',
-    watercolorUrl: '/images/spots/4.jpg',
+    watercolorUrl: 'images/spots/4.jpg',
     area: '台東區・谷中',
     description: '保留戰前木造老屋、階梯坡道與小雜貨舖的寧靜街區，轉角常能遇見曬太陽的街貓。',
     note: '傍晚在夕陽階梯看日落，順路買個現炸可樂餅邊走邊吃。'
