@@ -69,6 +69,13 @@ function selectType(typeKey) {
 function getTypeLabel(typeKey) {
   return SPOT_TYPES.find((item) => item.key === typeKey)?.label || typeKey
 }
+
+function resolveSpotImage(url) {
+  if (!url) return ''
+  if (/^https?:\/\//.test(url)) return url
+  const cleanPath = String(url).replace(/^\.?\//, '')
+  return `${import.meta.env.BASE_URL}${cleanPath}`
+}
 </script>
 
 <template>
@@ -129,7 +136,7 @@ function getTypeLabel(typeKey) {
               <div class="spot-thumb-wrap">
                 <SketchIllustration
                   :kind="spot.type"
-                  :src="spot.watercolorUrl"
+                  :src="resolveSpotImage(spot.watercolorUrl)"
                   :alt="`${spot.name}吉卜力水彩插畫`"
                   class="spot-thumb"
                 />
