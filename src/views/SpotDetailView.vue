@@ -26,6 +26,13 @@ const typeLabel = computed(() => {
     spot.value.type
   )
 })
+
+function resolveAssetUrl(url) {
+  if (!url) return ''
+  if (/^https?:\/\//.test(url)) return url
+  const cleanPath = String(url).replace(/^\.?\//, '')
+  return `${import.meta.env.BASE_URL}${cleanPath}`
+}
 </script>
 
 <template>
@@ -49,7 +56,7 @@ const typeLabel = computed(() => {
         <div class="detail-cover">
           <SketchIllustration
             :kind="spot.type"
-            :src="spot.watercolorUrl"
+            :src="resolveAssetUrl(spot.watercolorUrl)"
             :alt="`${spot.name}吉卜力水彩插畫`"
             class="detail-art"
           />
