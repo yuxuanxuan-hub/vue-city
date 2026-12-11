@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <title>日本城市旅誌</title>
+    <script>
+      (function () {
+        var repoBase = '/vue-city';
+        var path = window.location.pathname;
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        if (path.startsWith(repoBase)) {
+          var subPath = path.slice(repoBase.length) || '/';
+          var target = repoBase + '/?redirect=' + encodeURIComponent(subPath + search) + hash;
+          window.location.replace(target);
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
